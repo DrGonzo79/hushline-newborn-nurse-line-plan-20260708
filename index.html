@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hushline — Overnight newborn nurse line</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <nav><strong>Hushline</strong><a href="docs/PRD.md">PRD</a><a href="docs/OFFICE_HOURS.md">Office Hours</a><a href="research/notes.md">Research</a></nav>
+  <section class="hero-grid">
+    <div>
+      <p class="eyebrow">Data-aware overnight newborn support</p>
+      <h1>The nurse line that already knows your baby’s last 72 hours.</h1>
+      <p class="sub">Pediatric nurses and lactation consultants help first-time parents decide what to do at 3am using sleep, feeding, diaper, and symptom logs — not generic scripts.</p>
+      <div class="actions"><a class="btn" href="#dashboard">View sample dashboard</a><a class="btn secondary" href="docs/GTM.md">See offer ladder</a></div>
+    </div>
+    <div class="phone-card">
+      <div class="phone-top">Live case · 2:47 AM</div>
+      <h3>Maya R. · Baby Theo, 5 weeks</h3>
+      <p class="alert">Concern: 100.4°F temp + missed feed</p>
+      <ul>
+        <li>Last feed: 3h 25m ago, 54ml</li>
+        <li>Wet diapers: 5 in 24h</li>
+        <li>Sleep: 4h 10m stretch, unusual +38%</li>
+        <li>Red flag screen: verify rectal temp + behavior</li>
+      </ul>
+      <button id="triageBtn">Generate nurse prep</button>
+      <p id="triageOutput" class="note">Tap to preview clinician-only summary.</p>
+    </div>
+  </section>
+</header>
+<main>
+  <section class="kpis">
+    <div><span>9/10</span><p>Opportunity</p></div>
+    <div><span>+665%</span><p>Newborn sleep query growth</p></div>
+    <div><span>$1M-$10M</span><p>ARR potential</p></div>
+    <div><span>7 min</span><p>Target first response</p></div>
+  </section>
+  <section id="dashboard" class="panel">
+    <div>
+      <p class="eyebrow">Clinician console mockup</p>
+      <h2>Queue, context, escalation — all on one screen.</h2>
+      <p>The MVP keeps humans in control. AI summarizes logs, flags missing information, and drafts notes only for licensed clinicians.</p>
+    </div>
+    <div class="dashboard">
+      <div class="queue"><h3>Overnight queue</h3><p class="active">Theo · fever + missed feed</p><p>Lena · cluster feeding</p><p>Sam · wake to feed?</p></div>
+      <div class="chart"><h3>72h pattern</h3><div class="bars"><i style="height:45%"></i><i style="height:70%"></i><i style="height:35%"></i><i style="height:88%"></i><i style="height:60%"></i></div><small>Sleep stretch increased while intake dipped.</small></div>
+      <div class="checklist"><h3>Escalation checklist</h3><label><input type="checkbox" checked> Age under 2 months</label><label><input type="checkbox"> Confirm temp method</label><label><input type="checkbox"> Lethargy / breathing issue?</label><label><input type="checkbox" checked> Parent confidence before call: 1/5</label></div>
+    </div>
+  </section>
+  <section class="cards">
+    <article><h3>ICP</h3><p>First-time parents, newborn to six months, already tracking baby data and willing to pay to avoid panic or unnecessary ER trips.</p></article>
+    <article><h3>MVP</h3><p>Intake, uploads, nurse queue, Zoom/Twilio call, red-flag protocol, post-call summary, confidence score.</p></article>
+    <article><h3>AI strategy</h3><p>Clinician-only summarization, missing-field prompts, red-flag reminders, QA clustering. No autonomous medical advice.</p></article>
+  </section>
+  <section class="pricing">
+    <h2>Offer ladder</h2>
+    <div class="price-grid">
+      <div><b>Free</b><h3>3am safety webinar</h3><p>Lead magnet for parent groups and doulas.</p></div>
+      <div><b>$49</b><h3>Crisis consult</h3><p>One-off data-aware nurse/lactation session.</p></div>
+      <div class="featured"><b>$89/mo</b><h3>Night support</h3><p>Four overnight sessions with parent notes and follow-up.</p></div>
+      <div><b>$149/mo</b><h3>Premium</h3><p>Fair-use unlimited overnight access + lactation priority.</p></div>
+    </div>
+  </section>
+</main>
+<footer>Built from a public Ideabrowser Idea of the Day summary. See docs for diagnostic, architecture, risks, and roadmap.</footer>
+<script src="script.js"></script>
+</body>
+</html>

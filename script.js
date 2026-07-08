@@ -1,0 +1,1 @@
+document.getElementById('triageBtn').addEventListener('click',()=>{document.getElementById('triageOutput').textContent='Clinician prep: confirm rectal temperature and behavior first; baby is under 2 months, so fever threshold is high-risk. Review feeding trend and wet diapers, then escalate per protocol if temp is confirmed or parent reports lethargy/breathing changes.'})
